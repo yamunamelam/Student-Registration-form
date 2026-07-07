@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            background:white;
+            width:400px;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 0 20px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            text-align:center;
+            color:#2575fc;
+            margin-bottom:20px;
+        }
+
+        label{
+            font-weight:bold;
+            color:#333;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        input[type="date"],
+        textarea,
+        select{
+            width:100%;
+            padding:10px;
+            margin-top:5px;
+            margin-bottom:15px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            box-sizing:border-box;
+        }
+
+        textarea{
+            resize:none;
+        }
+
+        .gender{
+            margin-bottom:15px;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            width:48%;
+            padding:10px;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+            color:white;
+        }
+
+        input[type="submit"]{
+            background:#2575fc;
+        }
+
+        input[type="submit"]:hover{
+            background:#0d5fd6;
+        }
+
+        input[type="reset"]{
+            background:#ff4d4d;
+        }
+
+        input[type="reset"]:hover{
+            background:#cc0000;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Registration Form</h2>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email">
+
+<label>Password</label>
+<input type="password" placeholder="Enter password">
+
+<label>Confirm Password</label>
+<input type="password" placeholder="Confirm password">
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter phone number">
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Gender</label>
+
+<div class="gender">
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+</div>
+
+<label>Address</label>
+<textarea rows="3"></textarea>
+
+<label>Country</label>
+<select>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+<option>Canada</option>
+</select>
+
+<p>
+<input type="checkbox"> I agree to the Terms and Conditions.
+</p>
+
+<input type="submit" value="Register">
+<input type="reset" value="Reset">
+
+</form>
+
+</div>
+
+</body>
+</html>
